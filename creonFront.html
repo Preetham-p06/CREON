@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CREON — Creative Entropy Analyzer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="left">
+        <h1>
+          A tool to keep your human spark alive <br />
+          <span class="highlight">Boost Creativity.</span>
+        </h1>
+        <p class="subtitle">
+          CREON detects AI-like writing patterns and quantifies creativity —
+          helping humans stay original in an AI-saturated world.
+        </p>
+
+        <div class="stats">
+          <div><span class="number">99%</span><br />Accuracy</div>
+          <div><span class="number">10K+</span><br />Users</div>
+          <div><span class="number">380</span><br />Researchers</div>
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="toolbar">
+          <button class="btn green">Check Creativity</button>
+          <button class="btn yellow">Improve writing</button>
+          <button class="btn blue">Check citations</button>
+        </div>
+
+        <textarea
+          id="userInput"
+          placeholder="Enter your text here..."
+        ></textarea>
+
+        <div class="bottom">
+          <span id="charCount">0/10,000</span>
+          <button id="analyzeBtn" class="btn dark">Scan →</button>
+        </div>
+
+        <div id="resultContainer" class="result"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

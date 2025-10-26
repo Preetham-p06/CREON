@@ -1,0 +1,4 @@
+- [x] Modify adversarial_creativity function to add Model C generation after Model B
+- [x] Update return dictionary in adversarial_creativity to include model_c
+- [x] Update analyze_text_content to include model_c in output dictionary
+- [x] Update print statements in analyze_text_content to include Model C
